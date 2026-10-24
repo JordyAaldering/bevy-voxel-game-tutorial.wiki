@@ -1,5 +1,3 @@
-*   [Home](Home)
-
 1.  [Setting the scene](chapter01)
 2.  [Inspecting settings](chapter02)
 3.  [The first mesh](chapter03)
