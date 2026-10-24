@@ -1,7 +1,4 @@
-# Contents
-
-[Home](Home)
-
+* [Home](Home)
 *   [Setting the scene](chapter01)
 *   [Inspecting settings](chapter02)
 *   [The first mesh](chapter03)
