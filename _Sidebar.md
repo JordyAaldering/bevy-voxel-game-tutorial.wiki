@@ -12,5 +12,6 @@
 12. [Editor and refactoring](Editor-and-refactoring)
 13. [Phase'd chunk generation](Phase%27d-chunk-generation)
 14. [Serialization](Serialization)
-15. [Trees, finally!](Trees%2C-finally%21)
-16. [Pump up the noise](Pump-up-the-noise)
+15. [Scaling voxel types](Scaling-voxel-types)
+16. [Trees, finally!](Trees%2C-finally%21)
+17. [Pump up the noise](Pump-up-the-noise)
