@@ -15,3 +15,4 @@
 15. [Scaling voxel types](Scaling-voxel-types)
 16. [Trees, finally!](Trees%2C-finally%21)
 17. [Pump up the noise](Pump-up-the-noise)
+18. [Shader programming](Shader-programming)
