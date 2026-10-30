@@ -2,7 +2,7 @@
 
 # Building a Voxel Game with Rust and Bevy
 
-![](img/screenshot.png)
+![](img/chapter17.png)
 
 Learn how to build a voxel game using Rust and the Bevy game engine.
 
