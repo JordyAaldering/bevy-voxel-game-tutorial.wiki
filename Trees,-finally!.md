@@ -3,6 +3,8 @@ Finally, we can start *sprucing* up our world!
 Structures can write into adjacent chunks, so meshing must wait until nearby structures have been placed.
 Optional `direction` field is stored in the structure format but is not yet applied.
 
+TODO: variants, so we can have variations of the same structure type, like different trees.
+
 ### Steps performed
 
 *   Added a reusable `Structure` / `StructureVoxel` data model. Each voxel has a signed `WorldCoord` offset from the structure origin, a `VoxelType`, and an optional direction. Missing positions are left untouched; an explicit `"air"` voxel clears existing terrain.
