@@ -6,7 +6,7 @@
 6.  [Multiple voxel types](Multiple-voxel-types)
 7.  [Creating a player character](Creating-a-player-character)
 8.  [Breaking and placing blocks](Breaking-and-placing-blocks)
-9.  [Terrain Generation](Terrain-Generation)
+9.  [Terrain generation](Terrain-generation)
 10. [Generating the world](Generating-the-world)
 11. [Performance debugging](Performance-debugging)
 12. [Editor and refactoring](Editor-and-refactoring)
