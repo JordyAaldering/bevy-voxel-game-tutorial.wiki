@@ -16,5 +16,4 @@
 16. [Trees, finally!](Trees%2C-finally%21)
 17. [Pump up the noise](Pump-up-the-noise)
 18. [Shader programming](Shader-programming)
-19. [Towards a smooth terrain](Towards-a-smooth-terrain)
-20. [Marching](Marching)
+19. [Marching cubes](Marching-cubes)
