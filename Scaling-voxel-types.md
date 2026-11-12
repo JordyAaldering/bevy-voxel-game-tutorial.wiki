@@ -22,7 +22,7 @@ Solving this is actually quite tricky, and needs some shader work, which probabl
 3.  **Describe the faces in JSON.** A single `assets/voxels/voxels.json` maps each voxel type to its images:
 
     ```json
-    "grass": { "top": "grass_top", "bottom": "dirt", "sides": "grass_side" },
+    "grass": { "top": "grass", "bottom": "dirt", "sides": "grass_side" },
     "dirt":  { "all": "dirt" }
     ```
 
