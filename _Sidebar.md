@@ -17,3 +17,5 @@
 17. [Pump up the noise](Pump-up-the-noise)
 18. [Shader programming](Shader-programming)
 19. [Marching cubes](Marching-cubes)
+20. [Inventory](Inventory)
+21. [Structure editor](Structure-editor)
