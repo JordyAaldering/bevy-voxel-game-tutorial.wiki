@@ -1,5 +1,5 @@
 1.  [Setting the scene](Setting-the-scene)
-2.  [Peeking into the world](Peeking-into-the-world)
+2.  [Inspecting the world](Inspecting-the-world)
 3.  [The first mesh](The-first-mesh)
 4.  [Creating a chunk](Creating-a-chunk)
 5.  [Multiple chunks](Multiple-chunks)
