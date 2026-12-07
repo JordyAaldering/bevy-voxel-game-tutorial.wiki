@@ -19,5 +19,5 @@
 19. [Marching cubes](Marching-cubes)
 20. [Inventory](Inventory)
 21. [Structure editor](Structure-editor)
-22. [3D models](3D-models)
+22. [Mesh structures](Mesh-structures)
 23. [Lighting?](Lighting%3F)
