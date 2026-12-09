@@ -1,8 +1,11 @@
-![](img/chapter01.png)
+![A simple scene, containing just a voxel.](img/chapter01.png)
 
-Before we can start working with voxels, we need a basic Bevy project.
-Bevy makes breaking API changes approximately every three months, so follow the [quick start](https://bevy.org/learn/quick-start) to get your project up and running.
+Before we can start working with voxels, we need to set up our Bevy project.
+Bevy makes breaking API changes approximately every three months, so follow the [quick start](https://bevy.org/learn/quick-start) to get your project up and running with the latest version.
 Make sure your Cargo configuration is set up correctly; you don't want to spend hours waiting for compilation.
+In particular, besides the settings recommended by Bevy, you should enable dynamic linking.
+
+## The gameplay loop
 
 Bevy uses *schedules* to determine when systems run.
 The most common schedules are `Startup`, `Update`, and `FixedUpdate`.
@@ -235,7 +238,7 @@ fn is_focused(cursor: Single<&CursorOptions, With<PrimaryWindow>>) -> bool {
 
 Bevy provides a cleaner solution: [run conditions](https://bevy-cheatbook.github.io/programming/run-conditions.html).
 When adding the systems, we can attach a condition that determines whether they should run using `(a, b).run_if(is_focused)`.
-Bevy then runs systems *a* and *b* only when the condition is satisfied, keeping their logic separate from the question of whether they should execute.
+Bevy then runs systems *a* and *b* only when the condition is satisfied, keeping their logic separate from whether they should execute.
 
 ## Bevy design tips
 
