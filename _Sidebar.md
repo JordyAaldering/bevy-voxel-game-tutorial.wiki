@@ -20,4 +20,5 @@
 20. [Inventory](Inventory)
 21. [Structure editor](Structure-editor)
 22. [Mesh structures](Mesh-structures)
-23. [Lighting?](Lighting%3F)
+23. [Lighting](Lighting)
+24. [Shadows](Shadows)
